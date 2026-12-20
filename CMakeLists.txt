@@ -13,6 +13,7 @@ find_package(OpenGL REQUIRED)
 
 add_executable(PotatoENC
     src/main.cpp
+    src/S57Reader.cpp
 )
 
 target_include_directories(PotatoENC PRIVATE

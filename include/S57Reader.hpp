@@ -8,7 +8,7 @@
 class S57Reader
 {
 private:
-	generic* dataset = nullptr;
+	GDALDataset* dataset = nullptr;
 public:
 	S57Reader();
 	~S57Reader();
@@ -21,3 +21,4 @@ public:
 	S57Reader(const S57Reader&) = delete;
 	S57Reader& operator=(const S57Reader&) = delete;
 };
+
