@@ -11,7 +11,8 @@ int main()
 
     reader.printLayers();
 
-    reader.printFeatures("COALNE");
-
+    reader.printFeatures("CBLSUB");
+    reader.printFeatures("DEPARE");
+    reader.printFeatures("SOUNDG");
     return 0;
 }
